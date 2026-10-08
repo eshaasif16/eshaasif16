@@ -61,9 +61,7 @@
 
 - Advanced Machine Learning
 - AI Agents
-- RAG (Retrieval-Augmented Generation)
-- Docker
-- Cloud Deployment
+- Artificial Neural Networks
 
 ## 📫 Connect with Me
 
